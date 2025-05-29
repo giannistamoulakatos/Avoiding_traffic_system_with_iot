@@ -9,4 +9,4 @@
 ## 2ο μέρος
 Κώδικας τελικής φάσης όπου έχει αφαιρεθεί η οθόνη LCD και έχουν προσθεθεί οι τεχνολογίες GSM και GPS για την ενημέρωση των υπηρεσιών και των συγγενών του θύματος σε περίπτωση τροχαίου ατυχήματος.
 
-<img src="Avoiding_trafic_system_with_iot/2.jpg" width=300>
+<img src="https://github.com/giannistamoulakatos/Avoiding_trafic_system_with_iot/blob/main/2.jpg" width=300>
