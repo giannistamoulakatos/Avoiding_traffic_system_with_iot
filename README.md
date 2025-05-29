@@ -3,7 +3,7 @@
 ## 1ο μέρος
 Κώδικας πρώτης φάσης του συστήματος όπου δεν υπάρχουν οι έξυπνες τεχνολογίες και υπάρχουν μόνο οι λειτουργίες για την έγκυρη ειδοποίηση του οδηγού και μία LCD οθόνη όπου γράφει την απόσταση που απέχει ο οδηγός απο το όχημα που πρόκειται να διασταυρωθεί .
 
-<img src="Avoiding_trafic_system_with_iot/1.jpg" width=300>
+<img src="https://github.com/giannistamoulakatos/Avoiding_trafic_system_with_iot/blob/main/1.jpg" width=300>
 
 
 ## 2ο μέρος
