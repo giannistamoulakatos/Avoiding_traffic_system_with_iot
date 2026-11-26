@@ -112,7 +112,7 @@ Serial.println("start SIM800L");
   if(cm<=4 && cm1<=4)
   {
   Serial.println("send at");
-  serial_gsm.println("AT+CMGS=\"+11111111111112\""); // phone 
+  serial_gsm.println("AT+CMGS=\"+30xxxxxxxxxx\""); // phone 
   update_gsm();
   delay(2000);
   serial_gsm.println("It was accident");
